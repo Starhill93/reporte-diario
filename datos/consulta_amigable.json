@@ -1,5 +1,5 @@
 {
- "consultado": "2026-12-07T19:51",
+ "consultado": "2026-12-08T17:40",
  "anio": 2026,
  "ues": [
   {
@@ -7,27 +7,27 @@
    "nombre": "MINISTERIO DE LA MUJER Y POBLACIONES VULNERABLES- ADM. NIVEL CENTRAL",
    "pia": 218131283.0,
    "pim": 221167609.0,
-   "cert": 208887546.35,
-   "comp": 207005193.79,
-   "dev": 179521992.32
+   "cert": 209382665.27,
+   "comp": 207431084.32,
+   "dev": 180070179.66
   },
   {
    "codigo": "006-1160",
    "nombre": "PROGRAMA INTEGRAL NACIONAL PARA EL BIENESTAR FAMILIAR- INABIF",
    "pia": 448367312.0,
    "pim": 448541361.0,
-   "cert": 441589654.47,
-   "comp": 433513772.58,
-   "dev": 409124507.18
+   "cert": 441742132.61,
+   "comp": 434032510.62,
+   "dev": 409677144.2
   },
   {
    "codigo": "009-1232",
    "nombre": "PROGRAMA NACIONAL CONTRA LA VIOLENCIA FAMILIAR Y SEXUAL (PNCVFS)",
    "pia": 374037199.0,
    "pim": 372649212.0,
-   "cert": 367313973.25,
-   "comp": 365429770.26,
-   "dev": 325443856.81
+   "cert": 366868983.21,
+   "comp": 365273631.32,
+   "dev": 325642318.02
   }
  ],
  "fen": {
@@ -35,9 +35,9 @@
   "nombre": "INTERVENCIONES EXTRAORDINARIAS DEL FENOMENO EL NIÑO - FEN",
   "pia": 0.0,
   "pim": 10900474.0,
-  "cert": 8572534.16,
-  "comp": 3079077.5,
-  "dev": 354140.84
+  "cert": 8656959.58,
+  "comp": 3198886.0,
+  "dev": 398460.6
  },
  "fen_ues": [
   {
@@ -45,24 +45,24 @@
    "nombre": "MINISTERIO DE LA MUJER Y POBLACIONES VULNERABLES- ADM. NIVEL CENTRAL",
    "pia": 0.0,
    "pim": 2230404.0,
-   "cert": 1110877.51,
-   "comp": 1045379.16,
-   "dev": 174457.94
+   "cert": 1150455.93,
+   "comp": 1102665.66,
+   "dev": 193597.94
   },
   {
    "codigo": "006-1160",
    "nombre": "PROGRAMA INTEGRAL NACIONAL PARA EL BIENESTAR FAMILIAR- INABIF",
    "pia": 0.0,
    "pim": 10900474.0,
-   "cert": 8572534.16,
-   "comp": 3079077.5,
-   "dev": 354140.84
+   "cert": 8656959.58,
+   "comp": 3198886.0,
+   "dev": 398460.6
   },
   {
    "codigo": "009-1232",
    "nombre": "PROGRAMA NACIONAL CONTRA LA VIOLENCIA FAMILIAR Y SEXUAL (PNCVFS)",
    "pia": 0.0,
-   "pim": 1499950.0,
+   "pim": 1492681.0,
    "cert": 1492680.81,
    "comp": 1492680.81,
    "dev": 753748.3
@@ -91,7 +91,7 @@
    "anio": 2026,
    "pia": 448367312.0,
    "pim": 448541361.0,
-   "dev": 409124507.18
+   "dev": 409677144.2
   }
  ]
 }
