@@ -1,5 +1,5 @@
 {
- "consultado": "2026-12-04T14:56",
+ "consultado": "2026-12-07T19:51",
  "anio": 2026,
  "ues": [
   {
@@ -7,27 +7,27 @@
    "nombre": "MINISTERIO DE LA MUJER Y POBLACIONES VULNERABLES- ADM. NIVEL CENTRAL",
    "pia": 218131283.0,
    "pim": 221167609.0,
-   "cert": 209044692.71,
-   "comp": 207275600.61,
-   "dev": 178959036.92
+   "cert": 208887546.35,
+   "comp": 207005193.79,
+   "dev": 179521992.32
   },
   {
    "codigo": "006-1160",
    "nombre": "PROGRAMA INTEGRAL NACIONAL PARA EL BIENESTAR FAMILIAR- INABIF",
    "pia": 448367312.0,
    "pim": 448541361.0,
-   "cert": 441140967.47,
-   "comp": 433353257.3,
-   "dev": 407382347.41
+   "cert": 441589654.47,
+   "comp": 433513772.58,
+   "dev": 409124507.18
   },
   {
    "codigo": "009-1232",
    "nombre": "PROGRAMA NACIONAL CONTRA LA VIOLENCIA FAMILIAR Y SEXUAL (PNCVFS)",
    "pia": 374037199.0,
    "pim": 372649212.0,
-   "cert": 367032860.11,
-   "comp": 365375148.08,
-   "dev": 325678037.61
+   "cert": 367313973.25,
+   "comp": 365429770.26,
+   "dev": 325443856.81
   }
  ],
  "fen": {
@@ -35,9 +35,9 @@
   "nombre": "INTERVENCIONES EXTRAORDINARIAS DEL FENOMENO EL NIÑO - FEN",
   "pia": 0.0,
   "pim": 10900474.0,
-  "cert": 8475374.12,
-  "comp": 3022863.62,
-  "dev": 272143.0
+  "cert": 8572534.16,
+  "comp": 3079077.5,
+  "dev": 354140.84
  },
  "fen_ues": [
   {
@@ -45,18 +45,18 @@
    "nombre": "MINISTERIO DE LA MUJER Y POBLACIONES VULNERABLES- ADM. NIVEL CENTRAL",
    "pia": 0.0,
    "pim": 2230404.0,
-   "cert": 808892.3,
-   "comp": 755002.45,
-   "dev": 174721.44
+   "cert": 1110877.51,
+   "comp": 1045379.16,
+   "dev": 174457.94
   },
   {
    "codigo": "006-1160",
    "nombre": "PROGRAMA INTEGRAL NACIONAL PARA EL BIENESTAR FAMILIAR- INABIF",
    "pia": 0.0,
    "pim": 10900474.0,
-   "cert": 8475374.12,
-   "comp": 3022863.62,
-   "dev": 272143.0
+   "cert": 8572534.16,
+   "comp": 3079077.5,
+   "dev": 354140.84
   },
   {
    "codigo": "009-1232",
@@ -91,7 +91,7 @@
    "anio": 2026,
    "pia": 448367312.0,
    "pim": 448541361.0,
-   "dev": 407382347.41
+   "dev": 409124507.18
   }
  ]
 }
