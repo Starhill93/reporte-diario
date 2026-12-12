@@ -1,5 +1,5 @@
 {
- "consultado": "2026-12-10T23:49",
+ "consultado": "2026-12-11T23:37",
  "anio": 2026,
  "ues": [
   {
@@ -7,27 +7,27 @@
    "nombre": "MINISTERIO DE LA MUJER Y POBLACIONES VULNERABLES- ADM. NIVEL CENTRAL",
    "pia": 218131283.0,
    "pim": 221167609.0,
-   "cert": 209434938.12,
-   "comp": 207608376.02,
-   "dev": 180573373.83
+   "cert": 209579631.64,
+   "comp": 207977842.62,
+   "dev": 180992651.87
   },
   {
    "codigo": "006-1160",
    "nombre": "PROGRAMA INTEGRAL NACIONAL PARA EL BIENESTAR FAMILIAR- INABIF",
    "pia": 448367312.0,
    "pim": 448541361.0,
-   "cert": 441742132.61,
-   "comp": 434033771.62,
-   "dev": 409901401.45
+   "cert": 441443102.8,
+   "comp": 434041745.84,
+   "dev": 410117182.91
   },
   {
    "codigo": "009-1232",
    "nombre": "PROGRAMA NACIONAL CONTRA LA VIOLENCIA FAMILIAR Y SEXUAL (PNCVFS)",
    "pia": 374037199.0,
    "pim": 372649212.0,
-   "cert": 366906999.21,
-   "comp": 365269707.72,
-   "dev": 325638394.42
+   "cert": 366941282.06,
+   "comp": 365339029.27,
+   "dev": 325856277.16
   }
  ],
  "fen": {
@@ -35,9 +35,9 @@
   "nombre": "INTERVENCIONES EXTRAORDINARIAS DEL FENOMENO EL NIÑO - FEN",
   "pia": 0.0,
   "pim": 10900474.0,
-  "cert": 8656959.58,
-  "comp": 3197206.0,
-  "dev": 440335.6
+  "cert": 8433661.33,
+  "comp": 3250557.54,
+  "dev": 485675.6
  },
  "fen_ues": [
   {
@@ -45,8 +45,8 @@
    "nombre": "MINISTERIO DE LA MUJER Y POBLACIONES VULNERABLES- ADM. NIVEL CENTRAL",
    "pia": 0.0,
    "pim": 2230404.0,
-   "cert": 1212235.93,
-   "comp": 1201274.17,
+   "cert": 1212826.93,
+   "comp": 1209365.17,
    "dev": 193597.94
   },
   {
@@ -54,9 +54,9 @@
    "nombre": "PROGRAMA INTEGRAL NACIONAL PARA EL BIENESTAR FAMILIAR- INABIF",
    "pia": 0.0,
    "pim": 10900474.0,
-   "cert": 8656959.58,
-   "comp": 3197206.0,
-   "dev": 440335.6
+   "cert": 8433661.33,
+   "comp": 3250557.54,
+   "dev": 485675.6
   },
   {
    "codigo": "009-1232",
@@ -65,7 +65,7 @@
    "pim": 1492681.0,
    "cert": 1492680.81,
    "comp": 1492680.81,
-   "dev": 753748.3
+   "dev": 797295.37
   }
  ],
  "historico": [
@@ -91,7 +91,7 @@
    "anio": 2026,
    "pia": 448367312.0,
    "pim": 448541361.0,
-   "dev": 409901401.45
+   "dev": 410117182.91
   }
  ]
 }
