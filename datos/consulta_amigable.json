@@ -1,5 +1,5 @@
 {
- "consultado": "2026-12-16T00:17",
+ "consultado": "2026-12-16T15:27",
  "anio": 2026,
  "ues": [
   {
@@ -7,27 +7,27 @@
    "nombre": "MINISTERIO DE LA MUJER Y POBLACIONES VULNERABLES- ADM. NIVEL CENTRAL",
    "pia": 218131283.0,
    "pim": 221167609.0,
-   "cert": 211222852.11,
-   "comp": 211220935.42,
-   "dev": 182777421.56
+   "cert": 210875270.26,
+   "comp": 210226527.37,
+   "dev": 192008482.11
   },
   {
    "codigo": "006-1160",
    "nombre": "PROGRAMA INTEGRAL NACIONAL PARA EL BIENESTAR FAMILIAR- INABIF",
    "pia": 448367312.0,
    "pim": 448541361.0,
-   "cert": 441964686.94,
-   "comp": 435002843.65,
-   "dev": 414326447.24
+   "cert": 442685464.54,
+   "comp": 435606341.54,
+   "dev": 420451204.43
   },
   {
    "codigo": "009-1232",
    "nombre": "PROGRAMA NACIONAL CONTRA LA VIOLENCIA FAMILIAR Y SEXUAL (PNCVFS)",
    "pia": 374037199.0,
    "pim": 372649212.0,
-   "cert": 367231899.76,
-   "comp": 365727037.37,
-   "dev": 326973327.52
+   "cert": 367302894.29,
+   "comp": 365652986.65,
+   "dev": 351592369.05
   }
  ],
  "fen": {
@@ -35,9 +35,9 @@
   "nombre": "INTERVENCIONES EXTRAORDINARIAS DEL FENOMENO EL NIÑO - FEN",
   "pia": 0.0,
   "pim": 10900474.0,
-  "cert": 8851210.78,
-  "comp": 4004119.66,
-  "dev": 829981.64
+  "cert": 9526021.99,
+  "comp": 4443332.13,
+  "dev": 952529.4
  },
  "fen_ues": [
   {
@@ -45,27 +45,27 @@
    "nombre": "MINISTERIO DE LA MUJER Y POBLACIONES VULNERABLES- ADM. NIVEL CENTRAL",
    "pia": 0.0,
    "pim": 2230404.0,
-   "cert": 1526312.01,
-   "comp": 1572753.25,
-   "dev": 210947.24
+   "cert": 1587422.01,
+   "comp": 1632114.55,
+   "dev": 211478.54
   },
   {
    "codigo": "006-1160",
    "nombre": "PROGRAMA INTEGRAL NACIONAL PARA EL BIENESTAR FAMILIAR- INABIF",
    "pia": 0.0,
    "pim": 10900474.0,
-   "cert": 8851210.78,
-   "comp": 4004119.66,
-   "dev": 829981.64
+   "cert": 9526021.99,
+   "comp": 4443332.13,
+   "dev": 952529.4
   },
   {
    "codigo": "009-1232",
    "nombre": "PROGRAMA NACIONAL CONTRA LA VIOLENCIA FAMILIAR Y SEXUAL (PNCVFS)",
    "pia": 0.0,
    "pim": 1492681.0,
-   "cert": 1448681.81,
-   "comp": 1448681.81,
-   "dev": 837754.55
+   "cert": 1462041.81,
+   "comp": 1462041.81,
+   "dev": 880747.5
   }
  ],
  "historico": [
@@ -91,7 +91,7 @@
    "anio": 2026,
    "pia": 448367312.0,
    "pim": 448541361.0,
-   "dev": 414326447.24
+   "dev": 420451204.43
   }
  ]
 }
