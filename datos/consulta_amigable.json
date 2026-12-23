@@ -1,5 +1,5 @@
 {
- "consultado": "2026-12-22T13:23",
+ "consultado": "2026-12-23T13:16",
  "anio": 2026,
  "ues": [
   {
@@ -7,27 +7,27 @@
    "nombre": "MINISTERIO DE LA MUJER Y POBLACIONES VULNERABLES- ADM. NIVEL CENTRAL",
    "pia": 218131283.0,
    "pim": 221167609.0,
-   "cert": 211263998.17,
-   "comp": 210690221.81,
-   "dev": 195581293.54
+   "cert": 211248151.35,
+   "comp": 210756775.61,
+   "dev": 196538707.68
   },
   {
    "codigo": "006-1160",
    "nombre": "PROGRAMA INTEGRAL NACIONAL PARA EL BIENESTAR FAMILIAR- INABIF",
    "pia": 448367312.0,
    "pim": 448541361.0,
-   "cert": 442898909.17,
-   "comp": 435327346.65,
-   "dev": 422510147.49
+   "cert": 443744784.21,
+   "comp": 435982011.63,
+   "dev": 422895031.53
   },
   {
    "codigo": "009-1232",
    "nombre": "PROGRAMA NACIONAL CONTRA LA VIOLENCIA FAMILIAR Y SEXUAL (PNCVFS)",
    "pia": 374037199.0,
    "pim": 372649212.0,
-   "cert": 366400059.2,
-   "comp": 365564939.64,
-   "dev": 358086552.56
+   "cert": 366424345.6,
+   "comp": 365619040.75,
+   "dev": 358813755.69
   }
  ],
  "fen": {
@@ -35,9 +35,9 @@
   "nombre": "INTERVENCIONES EXTRAORDINARIAS DEL FENOMENO EL NIÑO - FEN",
   "pia": 0.0,
   "pim": 10900474.0,
-  "cert": 10578453.22,
-  "comp": 5002445.37,
-  "dev": 1572236.41
+  "cert": 10554743.35,
+  "comp": 5536042.94,
+  "dev": 1722637.82
  },
  "fen_ues": [
   {
@@ -46,17 +46,17 @@
    "pia": 0.0,
    "pim": 2230404.0,
    "cert": 1743245.26,
-   "comp": 1738704.3,
-   "dev": 372720.99
+   "comp": 1739024.3,
+   "dev": 427638.7
   },
   {
    "codigo": "006-1160",
    "nombre": "PROGRAMA INTEGRAL NACIONAL PARA EL BIENESTAR FAMILIAR- INABIF",
    "pia": 0.0,
    "pim": 10900474.0,
-   "cert": 10578453.22,
-   "comp": 5002445.37,
-   "dev": 1572236.41
+   "cert": 10554743.35,
+   "comp": 5536042.94,
+   "dev": 1722637.82
   },
   {
    "codigo": "009-1232",
@@ -65,7 +65,7 @@
    "pim": 1492681.0,
    "cert": 1462041.81,
    "comp": 1462041.81,
-   "dev": 1069886.27
+   "dev": 1157859.12
   }
  ],
  "historico": [
@@ -91,7 +91,7 @@
    "anio": 2026,
    "pia": 448367312.0,
    "pim": 448541361.0,
-   "dev": 422510147.49
+   "dev": 422895031.53
   }
  ]
 }
