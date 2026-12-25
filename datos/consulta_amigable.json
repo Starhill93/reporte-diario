@@ -1,5 +1,5 @@
 {
- "consultado": "2026-12-24T12:58",
+ "consultado": "2026-12-25T12:58",
  "anio": 2026,
  "ues": [
   {
@@ -7,27 +7,27 @@
    "nombre": "MINISTERIO DE LA MUJER Y POBLACIONES VULNERABLES- ADM. NIVEL CENTRAL",
    "pia": 218131283.0,
    "pim": 221167609.0,
-   "cert": 211454334.02,
-   "comp": 210470677.83,
-   "dev": 197497083.58
+   "cert": 211124940.78,
+   "comp": 210154574.35,
+   "dev": 197778511.41
   },
   {
    "codigo": "006-1160",
    "nombre": "PROGRAMA INTEGRAL NACIONAL PARA EL BIENESTAR FAMILIAR- INABIF",
    "pia": 448367312.0,
    "pim": 448541361.0,
-   "cert": 444040672.55,
-   "comp": 440009643.84,
-   "dev": 423476547.21
+   "cert": 443850094.16,
+   "comp": 441523883.86,
+   "dev": 424796841.29
   },
   {
    "codigo": "009-1232",
    "nombre": "PROGRAMA NACIONAL CONTRA LA VIOLENCIA FAMILIAR Y SEXUAL (PNCVFS)",
    "pia": 374037199.0,
    "pim": 372649212.0,
-   "cert": 366345431.56,
-   "comp": 365756702.74,
-   "dev": 360060514.85
+   "cert": 365859225.07,
+   "comp": 365230680.36,
+   "dev": 360126045.75
   }
  ],
  "fen": {
@@ -35,9 +35,9 @@
   "nombre": "INTERVENCIONES EXTRAORDINARIAS DEL FENOMENO EL NIÑO - FEN",
   "pia": 0.0,
   "pim": 10900474.0,
-  "cert": 10817621.31,
-  "comp": 9092843.54,
-  "dev": 1919718.81
+  "cert": 10822763.76,
+  "comp": 10748655.02,
+  "dev": 2238358.51
  },
  "fen_ues": [
   {
@@ -45,27 +45,27 @@
    "nombre": "MINISTERIO DE LA MUJER Y POBLACIONES VULNERABLES- ADM. NIVEL CENTRAL",
    "pia": 0.0,
    "pim": 2230404.0,
-   "cert": 1743245.26,
-   "comp": 1738700.5,
-   "dev": 483914.55
+   "cert": 1729675.56,
+   "comp": 1727034.7,
+   "dev": 523504.75
   },
   {
    "codigo": "006-1160",
    "nombre": "PROGRAMA INTEGRAL NACIONAL PARA EL BIENESTAR FAMILIAR- INABIF",
    "pia": 0.0,
    "pim": 10900474.0,
-   "cert": 10817621.31,
-   "comp": 9092843.54,
-   "dev": 1919718.81
+   "cert": 10822763.76,
+   "comp": 10748655.02,
+   "dev": 2238358.51
   },
   {
    "codigo": "009-1232",
    "nombre": "PROGRAMA NACIONAL CONTRA LA VIOLENCIA FAMILIAR Y SEXUAL (PNCVFS)",
    "pia": 0.0,
    "pim": 1492681.0,
-   "cert": 1462041.81,
-   "comp": 1462041.81,
-   "dev": 1199135.07
+   "cert": 1458659.31,
+   "comp": 1458659.31,
+   "dev": 1241685.93
   }
  ],
  "historico": [
@@ -91,7 +91,7 @@
    "anio": 2026,
    "pia": 448367312.0,
    "pim": 448541361.0,
-   "dev": 423476547.21
+   "dev": 424796841.29
   }
  ]
 }
