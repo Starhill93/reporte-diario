@@ -1,5 +1,5 @@
 {
- "consultado": "2026-12-25T12:58",
+ "consultado": "2026-12-28T16:43",
  "anio": 2026,
  "ues": [
   {
@@ -7,27 +7,27 @@
    "nombre": "MINISTERIO DE LA MUJER Y POBLACIONES VULNERABLES- ADM. NIVEL CENTRAL",
    "pia": 218131283.0,
    "pim": 221167609.0,
-   "cert": 211124940.78,
-   "comp": 210154574.35,
-   "dev": 197778511.41
+   "cert": 211312261.77,
+   "comp": 210228474.15,
+   "dev": 198639853.68
   },
   {
    "codigo": "006-1160",
    "nombre": "PROGRAMA INTEGRAL NACIONAL PARA EL BIENESTAR FAMILIAR- INABIF",
    "pia": 448367312.0,
    "pim": 448541361.0,
-   "cert": 443850094.16,
-   "comp": 441523883.86,
-   "dev": 424796841.29
+   "cert": 443818443.51,
+   "comp": 441482441.64,
+   "dev": 425537300.01
   },
   {
    "codigo": "009-1232",
    "nombre": "PROGRAMA NACIONAL CONTRA LA VIOLENCIA FAMILIAR Y SEXUAL (PNCVFS)",
    "pia": 374037199.0,
    "pim": 372649212.0,
-   "cert": 365859225.07,
-   "comp": 365230680.36,
-   "dev": 360126045.75
+   "cert": 365933953.77,
+   "comp": 365172113.89,
+   "dev": 360272957.01
   }
  ],
  "fen": {
@@ -35,9 +35,9 @@
   "nombre": "INTERVENCIONES EXTRAORDINARIAS DEL FENOMENO EL NIÑO - FEN",
   "pia": 0.0,
   "pim": 10900474.0,
-  "cert": 10822763.76,
-  "comp": 10748655.02,
-  "dev": 2238358.51
+  "cert": 10826533.88,
+  "comp": 10744111.32,
+  "dev": 2392957.85
  },
  "fen_ues": [
   {
@@ -47,16 +47,16 @@
    "pim": 2230404.0,
    "cert": 1729675.56,
    "comp": 1727034.7,
-   "dev": 523504.75
+   "dev": 598530.1
   },
   {
    "codigo": "006-1160",
    "nombre": "PROGRAMA INTEGRAL NACIONAL PARA EL BIENESTAR FAMILIAR- INABIF",
    "pia": 0.0,
    "pim": 10900474.0,
-   "cert": 10822763.76,
-   "comp": 10748655.02,
-   "dev": 2238358.51
+   "cert": 10826533.88,
+   "comp": 10744111.32,
+   "dev": 2392957.85
   },
   {
    "codigo": "009-1232",
@@ -91,7 +91,7 @@
    "anio": 2026,
    "pia": 448367312.0,
    "pim": 448541361.0,
-   "dev": 424796841.29
+   "dev": 425537300.01
   }
  ]
 }
