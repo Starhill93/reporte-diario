@@ -1,33 +1,33 @@
 {
- "consultado": "2026-12-29T14:15",
+ "consultado": "2026-12-30T13:46",
  "anio": 2026,
  "ues": [
   {
    "codigo": "001-1087",
    "nombre": "MINISTERIO DE LA MUJER Y POBLACIONES VULNERABLES- ADM. NIVEL CENTRAL",
    "pia": 218131283.0,
-   "pim": 221167609.0,
-   "cert": 211306938.24,
-   "comp": 210633847.23,
-   "dev": 201269665.03
+   "pim": 220404857.0,
+   "cert": 211237088.14,
+   "comp": 210739887.37,
+   "dev": 202079518.93
   },
   {
    "codigo": "006-1160",
    "nombre": "PROGRAMA INTEGRAL NACIONAL PARA EL BIENESTAR FAMILIAR- INABIF",
    "pia": 448367312.0,
-   "pim": 448541361.0,
-   "cert": 443919790.72,
-   "comp": 441490910.56,
-   "dev": 425714567.19
+   "pim": 449858899.0,
+   "cert": 444114400.48,
+   "comp": 443529690.76,
+   "dev": 427683246.36
   },
   {
    "codigo": "009-1232",
    "nombre": "PROGRAMA NACIONAL CONTRA LA VIOLENCIA FAMILIAR Y SEXUAL (PNCVFS)",
    "pia": 374037199.0,
-   "pim": 372649212.0,
-   "cert": 366320428.79,
-   "comp": 365247171.15,
-   "dev": 361176425.74
+   "pim": 372094426.0,
+   "cert": 366195595.01,
+   "comp": 365722461.28,
+   "dev": 362853879.56
   }
  ],
  "fen": {
@@ -35,9 +35,9 @@
   "nombre": "INTERVENCIONES EXTRAORDINARIAS DEL FENOMENO EL NIÑO - FEN",
   "pia": 0.0,
   "pim": 10900474.0,
-  "cert": 10852735.61,
-  "comp": 10792152.22,
-  "dev": 2470336.15
+  "cert": 10853975.61,
+  "comp": 10788636.2,
+  "dev": 2859631.38
  },
  "fen_ues": [
   {
@@ -45,18 +45,18 @@
    "nombre": "MINISTERIO DE LA MUJER Y POBLACIONES VULNERABLES- ADM. NIVEL CENTRAL",
    "pia": 0.0,
    "pim": 2230404.0,
-   "cert": 1729675.56,
-   "comp": 1727034.7,
-   "dev": 620226.31
+   "cert": 1622267.75,
+   "comp": 1622175.47,
+   "dev": 713061.37
   },
   {
    "codigo": "006-1160",
    "nombre": "PROGRAMA INTEGRAL NACIONAL PARA EL BIENESTAR FAMILIAR- INABIF",
    "pia": 0.0,
    "pim": 10900474.0,
-   "cert": 10852735.61,
-   "comp": 10792152.22,
-   "dev": 2470336.15
+   "cert": 10853975.61,
+   "comp": 10788636.2,
+   "dev": 2859631.38
   },
   {
    "codigo": "009-1232",
@@ -65,7 +65,7 @@
    "pim": 1492681.0,
    "cert": 1458659.31,
    "comp": 1458659.31,
-   "dev": 1324452.63
+   "dev": 1337812.63
   }
  ],
  "historico": [
@@ -90,8 +90,8 @@
   {
    "anio": 2026,
    "pia": 448367312.0,
-   "pim": 448541361.0,
-   "dev": 425714567.19
+   "pim": 449858899.0,
+   "dev": 427683246.36
   }
  ]
 }
