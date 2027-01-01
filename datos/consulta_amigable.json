@@ -1,33 +1,33 @@
 {
- "consultado": "2026-12-31T14:07",
- "anio": 2026,
+ "consultado": "2027-01-01T14:07",
+ "anio": 2027,
  "ues": [
   {
    "codigo": "001-1087",
    "nombre": "MINISTERIO DE LA MUJER Y POBLACIONES VULNERABLES- ADM. NIVEL CENTRAL",
    "pia": 218131283.0,
    "pim": 220404857.0,
-   "cert": 212434536.19,
-   "comp": 213140045.14,
-   "dev": 204784657.5
+   "cert": 211004137.33,
+   "comp": 210617109.05,
+   "dev": 208590118.27
   },
   {
    "codigo": "006-1160",
    "nombre": "PROGRAMA INTEGRAL NACIONAL PARA EL BIENESTAR FAMILIAR- INABIF",
    "pia": 448367312.0,
    "pim": 449858899.0,
-   "cert": 445496873.81,
-   "comp": 445403394.17,
-   "dev": 431238915.34
+   "cert": 443536212.02,
+   "comp": 443132401.17,
+   "dev": 439048225.9
   },
   {
    "codigo": "009-1232",
    "nombre": "PROGRAMA NACIONAL CONTRA LA VIOLENCIA FAMILIAR Y SEXUAL (PNCVFS)",
    "pia": 374037199.0,
    "pim": 372094426.0,
-   "cert": 366125407.86,
-   "comp": 365859976.94,
-   "dev": 363865807.45
+   "cert": 365170760.75,
+   "comp": 365053086.17,
+   "dev": 364675359.24
   }
  ],
  "fen": {
@@ -35,9 +35,9 @@
   "nombre": "INTERVENCIONES EXTRAORDINARIAS DEL FENOMENO EL NIÑO - FEN",
   "pia": 0.0,
   "pim": 10900474.0,
-  "cert": 10788443.65,
-  "comp": 10777918.34,
-  "dev": 3486389.28
+  "cert": 8983688.85,
+  "comp": 8953656.52,
+  "dev": 7751264.17
  },
  "fen_ues": [
   {
@@ -45,26 +45,26 @@
    "nombre": "MINISTERIO DE LA MUJER Y POBLACIONES VULNERABLES- ADM. NIVEL CENTRAL",
    "pia": 0.0,
    "pim": 2230404.0,
-   "cert": 1629535.81,
-   "comp": 1637705.77,
-   "dev": 913045.62
+   "cert": 1622535.81,
+   "comp": 1619504.36,
+   "dev": 1566104.36
   },
   {
    "codigo": "006-1160",
    "nombre": "PROGRAMA INTEGRAL NACIONAL PARA EL BIENESTAR FAMILIAR- INABIF",
    "pia": 0.0,
    "pim": 10900474.0,
-   "cert": 10788443.65,
-   "comp": 10777918.34,
-   "dev": 3486389.28
+   "cert": 8983688.85,
+   "comp": 8953656.52,
+   "dev": 7751264.17
   },
   {
    "codigo": "009-1232",
    "nombre": "PROGRAMA NACIONAL CONTRA LA VIOLENCIA FAMILIAR Y SEXUAL (PNCVFS)",
    "pia": 0.0,
    "pim": 1492681.0,
-   "cert": 1458659.31,
-   "comp": 1458659.31,
+   "cert": 1457699.31,
+   "comp": 1457699.31,
    "dev": 1457699.31
   }
  ],
@@ -92,6 +92,12 @@
    "pia": 448367312.0,
    "pim": 449858899.0,
    "dev": 431238915.34
+  },
+  {
+   "anio": 2027,
+   "pia": 448367312.0,
+   "pim": 449858899.0,
+   "dev": 439048225.9
   }
  ]
 }
